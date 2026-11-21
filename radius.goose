@@ -34,11 +34,11 @@
 namespace radius;
 
 import std;
-import net from "SorinS/netgoose@v0.9.0";
-import bignum from "SorinS/bigmongoose@v0.9.0";
-import x509 from "SorinS/x509goose@v0.9.0";
-import tls from "SorinS/tlsgoose@v0.9.0";
-import ntlm from "SorinS/ntlmgoose@v0.9.0";
+import net from "SorinS/netgoose@v0.9.1";
+import bignum from "SorinS/bigmongoose@v0.9.1";
+import x509 from "SorinS/x509goose@v0.9.1";
+import tls from "SorinS/tlsgoose@v0.9.1";
+import ntlm from "SorinS/ntlmgoose@v0.9.1";
 import bignum.md5;
 import bignum.hmac;
 import bignum.ct;
