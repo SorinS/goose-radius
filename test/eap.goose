@@ -5,7 +5,7 @@
 // server the peer does not trust, and a Nak to another method.
 import std;
 import radius from "..";
-import crypto from "SorinS/goose-crypto@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.8";
 import net from "SorinS/netgoose@v0.9.6";
 import ntlm from "SorinS/ntlmgoose@v0.9.6";
 import radius.mschap;
