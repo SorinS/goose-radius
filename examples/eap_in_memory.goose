@@ -11,19 +11,17 @@
 
 import std;
 import radius from "..";
-import entropy from "SorinS/entropygoose@v0.9.5";
-import net from "SorinS/netgoose@v0.9.5";
-import bignum from "SorinS/bigmongoose@v0.9.5";
-import asn1 from "SorinS/asn1goose@v0.9.5";
-import x509 from "SorinS/x509goose@v0.9.5";
-import tls from "SorinS/tlsgoose@v0.9.5";
-import ntlm from "SorinS/ntlmgoose@v0.9.5";
+import crypto from "SorinS/goose-crypto@v0.9.6";
+import net from "SorinS/netgoose@v0.9.6";
+import ntlm from "SorinS/ntlmgoose@v0.9.6";
 import radius.mschap;
 import radius.eap;
 import radius.server;
-import tls.handshake;
-import x509.keys;
-import x509.create;
+import crypto.tls;
+import crypto.tls.handshake;
+import crypto.x509;
+import crypto.x509.keys;
+import crypto.x509.create;
 
 let SECRET: const u8[:] = "testing123";
 

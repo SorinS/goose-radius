@@ -22,11 +22,11 @@
 namespace radius;
 
 import std;
-import bignum;
-import bignum.ct;
-import entropy;
-import tls;
-import tls.handshake;
+import crypto.bignum;
+import crypto.bignum.ct;
+import os;
+import crypto.tls;
+import crypto.tls.handshake;
 
 // One EAP conversation and the State that names it.
 struct EapEntry { state: u8[16], started: i64, s: EapSession }
@@ -123,7 +123,7 @@ fn handle_eap<F>(srv: Server&, cfg: const EapConfig&, req: const Packet&, resp: 
         let code, id, n, t, ok = eap_header(msg);
         if !ok || code != EAP_RESPONSE || t != EAP_IDENTITY { return ERR_EAP; }
         var e = EapEntry { state: [0; 16], started: now, s: eap_session(cfg) };
-        entropy::random_bytes(e.state);
+        assert(::random_bytes(e.state));
         srv.sessions.push(e);
         i = srv.sessions.len - 1;
     }
